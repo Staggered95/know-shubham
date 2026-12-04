@@ -1,17 +1,20 @@
 import { projects } from '../data/portfolioData';
 import ProjectCard from './ProjectCard';
 import YumeTunesShowcase from './YumeTunesShowcase';
+import YumeTunesMobileShowcase from './YumeTunesMobileShowcase';
 
 const Projects = () => {
-  const otherProjects = projects.filter(project => project.id !== 'yumetunes');
+  const featuredIds = ['yumetunes', 'yumetunes-mobile'];
+  const otherProjects = projects.filter((project) => !featuredIds.includes(project.id));
 
   return (
     <section id="projects" className="scroll-mt-24">
       <h2 className="text-3xl md:text-4xl font-bold mb-12 text-text-main flex items-center gap-4">
         <span className="text-accent-primary font-mono text-2xl">./</span> Featured Work
       </h2>
-      
+
       <YumeTunesShowcase />
+      <YumeTunesMobileShowcase />
 
       <h3 className="text-2xl font-bold mb-8 text-text-main flex items-center gap-3">
         <span className="text-text-muted font-mono text-xl">./</span> Other Projects

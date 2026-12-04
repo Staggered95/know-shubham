@@ -54,7 +54,7 @@ const About = () => {
             <p><span className="text-accent-primary">➜</span> <span className="text-blue-400">~</span> whoami</p>
             <p className="mt-1 text-text-main">{personalInfo.name}</p>
             <p className="mt-3"><span className="text-accent-primary">➜</span> <span className="text-blue-400">~</span> cat interests.txt</p>
-            <p className="mt-1 text-text-main">Web Development, Linux Ricing, Anime, Deep Space</p>
+            <p className="mt-1 text-text-main">Full-Stack & Mobile Dev, Linux Ricing, Systems, Anime</p>
             <p className="mt-3"><span className="text-accent-primary">➜</span> <span className="text-blue-400">~</span> uptime</p>
             <p className="mt-1 text-text-main">5-6 hours of absolute focus</p>
             <p className="mt-3 animate-pulse">_</p>
