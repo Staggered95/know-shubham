@@ -5,12 +5,10 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Certificates from './components/Certificates';
 import Footer from './components/Footer';
-import BackgroundFX from './components/BackgroundFX';
 
 function App() {
   return (
     <div className="relative min-h-screen flex flex-col items-center">
-      <BackgroundFX/>
 
       <div className="relative z-10 w-full flex flex-col items-center">
         <Navbar />
