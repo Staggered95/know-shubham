@@ -66,7 +66,7 @@ export const projects = [
       { type: "image", url: "/assets/yumetunes-mobile/user_playlists.jpg" },
       { type: "image", url: "/assets/yumetunes-mobile/user_profile.jpg" },
     ],
-    logo: "/assets/yume-tunes/logo.jpg",
+    logo: "/yumetunes-mobile-logo.png",
     apkUrl: "https://github.com/Staggered95/yumetunes-mobile/releases/download/v1.0.0/YumeTunes-v1.0.0-arm64-v8a.apk",
   },
   {
