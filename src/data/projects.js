@@ -85,7 +85,7 @@ export const projects = [
     ],
     githubRepo: "https://github.com/Staggered95/vocal-hire",
     media: [
-      { type: "video", url: "/assets/vocal-hire/vocal-hire.mp4" },
+      { type: "video", url: "/assets/vocal-hire/vocal-hire.mp4", playbackRate: 4 },
     ],
   },
   {
@@ -129,7 +129,7 @@ export const projects = [
     githubRepo: "https://github.com/Staggered95/grid-pulse",
     liveDemo: "https://freeflowenergy.duckdns.org",
     media: [
-      { type: "video", url: "/assets/grid-pulse/grid-pulse.mp4" },
+      { type: "video", url: "/assets/grid-pulse/grid-pulse.mp4", playbackRate: 4 },
     ],
   },
   {

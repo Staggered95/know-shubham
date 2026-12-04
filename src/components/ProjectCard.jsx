@@ -78,6 +78,9 @@ const ProjectCard = ({ project }) => {
                   loop
                   muted
                   playsInline
+                  onLoadedMetadata={(e) => {
+                    e.currentTarget.playbackRate = currentMedia.playbackRate || 2;
+                  }}
                 />
               ) : (
                 <motion.img
